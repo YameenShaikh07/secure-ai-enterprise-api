@@ -1,0 +1,32 @@
+{
+  "employees": [
+    {
+      "employee_id": "E101",
+      "name": "Aisha Verma",
+      "role": "Software Engineer",
+      "department": "Engineering",
+      "leave_balance": 12
+    },
+    {
+      "employee_id": "E102",
+      "name": "Rohan Mehta",
+      "role": "Security Analyst",
+      "department": "InfoSec",
+      "leave_balance": 8
+    },
+    {
+      "employee_id": "E103",
+      "name": "Priya Nair",
+      "role": "HR Manager",
+      "department": "Human Resources",
+      "leave_balance": 15
+    },
+    {
+      "employee_id": "E104",
+      "name": "Karan Shah",
+      "role": "DevOps Engineer",
+      "department": "Engineering",
+      "leave_balance": 5
+    }
+  ]
+}
